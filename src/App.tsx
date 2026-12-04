@@ -132,17 +132,15 @@ function App() {
             <div>
               <h3>Sobre mim</h3>
               <p>
-                Estudante de Desenvolvimento de Software Multiplataforma e
-                tenho interesse especial nas áreas de desenvolvimento,
-                qualidade de software e experiência do usuário. Gosto de
-                aprender, trabalhar em equipe e transformar ideias em soluções
-                que façam sentido para as pessoas.
+                Desenvolvedora com experiência em qualidade de software, automação, nuvem, análise de logs, desenvolvimento full-stack e 2 anos de experiência trabalhando como analista de testes EMV, meios de pagamentos.
+
+                Conhecimentos em computação em nuvem, com foco em AWS, Google Cloud, Microsoft Azure, Conhecimento em Python, Java, JavaScript, Kotlin Multiplataform. SpringBoot, APIs REST, SQL, Git e Linux.
               </p>
 
               <div className="tags">
                 <span>Desenvolvimento</span>
-                <span>QA</span>
-                <span>UX</span>
+                <span>Cloud Computing</span>
+                <span>Infraestrutura</span>
                 <span>Trabalho em equipe</span>
               </div>
             </div>
@@ -185,7 +183,13 @@ function App() {
             <div className="icon-box">✎</div>
             <div className="full-width">
               <h3>Cursos e certificados</h3>
+
+
               <div className="timeline">
+                <div>
+                  <strong> AWS Cloud Foundations Training Badge</strong>
+                  <span>AWS Academy Graduate</span>
+                </div>
                 <div>
                   <strong>Google Cloud Computing Foundations</strong>
                   <span>Google Learn</span>
@@ -235,9 +239,13 @@ function App() {
                 <p>{project.description}</p>
 
                 <div className="tags">
-                  {project.technologies.map((technology) => (
-                    <span key={technology}>{technology}</span>
+                  {project.technologies.slice(0, 4).map((tech) => (
+                    <span key={tech}>{tech}</span>
                   ))}
+
+                  {project.technologies.length > 4 && (
+                    <span>+{project.technologies.length - 4}</span>
+                  )}
                 </div>
 
                 <a href={`#/projetos/${project.slug}`}>
@@ -274,23 +282,43 @@ function App() {
       </main>
 
       <footer id="contato" className="footer">
-        <div>
+        <div className="footer-main">
           <span className="brand">VM</span>
-          <p>
+
+          <div className="footer-identity">
             <strong>Vitória Moreno Tomazeli</strong>
-            <br />
-            Desenvolvimento de Software Multiplataforma
-          </p>
-          <p>LinkedIn: <a href="https://www.linkedin.com/in/vitoria-tomazeli" target="_blank" rel="noreferrer">linkedin.com/in/vitoria-tomazeli</a></p>
+            <p>Desenvolvimento de Software Multiplataforma</p>
+          </div>
+
+          <nav className="footer-socials" aria-label="Redes profissionais">
+            <a
+              className="footer-social-link"
+              href="https://www.linkedin.com/in/vitoria-tomazeli"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+
+            <a
+              className="footer-social-link"
+              href="https://www.credly.com/users/vitoria-tomazeli/badges/credly"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Credly ↗
+            </a>
+          </nav>
         </div>
 
-        <div className="footer-links">
+        <div className="footer-actions">
           <a
+            className="footer-social-link"
             href="https://github.com/vitomazeli"
             target="_blank"
             rel="noreferrer"
           >
-            GitHub
+            GitHub ↗
           </a>
 
           <button

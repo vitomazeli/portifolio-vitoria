@@ -177,5 +177,59 @@ export const projects: Project[] = [
       "/images/legato-tela-edicao-perfil.png"],
 
     github: "https://github.com/tba-txt/legato-mobile-backend"
-  }
+  },
+
+
+
+{
+  semester: "6º semestre",
+  title: "KORA – Loja Inteligente",
+  slug: "kora",
+
+  description:
+    "Sistema inteligente de gerenciamento comercial integrado à Internet das Coisas (IoT), com monitoramento da ocupação de prateleiras em tempo real.",
+
+  fullDescription:
+    "O KORA – Loja Inteligente é uma solução desenvolvida para auxiliar no gerenciamento de estabelecimentos comerciais, integrando uma aplicação Desktop a um backend e a um dispositivo IoT. A plataforma utiliza Kotlin Multiplatform e Compose Multiplatform na interface, enquanto o backend, desenvolvido com Kotlin e Spring Boot, disponibiliza uma API REST e gerencia a persistência dos dados em SQLite. Como diferencial, o projeto integra um ESP32 e um sensor ultrassônico HC-SR04 para monitorar a ocupação de prateleiras. As leituras são transmitidas via Wi-Fi utilizando MQTT, recebidas pelo backend e armazenadas para consulta.",
+
+  participation:
+    "Responsável pelo desenvolvimento integral do projeto, desde o planejamento e definição da arquitetura até a implementação, integração e documentação. Desenvolvi a interface Desktop com Kotlin Multiplatform e Compose Multiplatform, implementei o backend com Kotlin e Spring Boot, incluindo API REST, organização em camadas e persistência com SQLite. Também desenvolvi a integração MQTT, o Listener para recebimento das mensagens IoT, programei o ESP32 em C++, realizei a montagem do circuito com o sensor HC-SR04, configurei o broker Mosquitto e executei os testes de integração entre os componentes.",
+
+  technologies: [
+    "Kotlin",
+    "Kotlin Multiplatform",
+    "Compose Multiplatform",
+    "Kotlin/JVM",
+    "Spring Boot",
+    "Spring Data JPA",
+    "Hibernate",
+    "SQLite",
+    "Eclipse Paho MQTT",
+    "Swagger / OpenAPI",
+    "Gradle",
+    "ESP32",
+    "HC-SR04",
+    "C++",
+    "Arduino IDE",
+    "MQTT",
+    "Mosquitto",
+    "Wokwi"
+  ],
+
+  className: "project-kora",
+
+  image: "/images/kora-dashboard.png",
+
+  gallery: [
+    "/images/kora-dashboard.png",
+    "/images/kora-login.png",
+    "/images/kora-produtos.png",
+    "/images/kora-prototipo-wokwi.png",
+    "/images/kora-dispositivo-fisico.jpeg"
+
+  ],
+
+  github: "https://github.com/vitomazeli/loja-inteligente-backend"
+}
+
 ];
